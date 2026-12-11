@@ -1,0 +1,8 @@
+{
+  "label": "CrossTable Flex",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "A multi-measure cross table: numbers, texts, images and in-cell charts side by side, with values taken as Power BI returns them"
+  }
+}

@@ -301,6 +301,8 @@ This card replaces the Top level / Sub level / Row header format cards and the L
 
 Holds the **License Key** that unlocks the Pro edition (Excel export, no watermark). See [Editions](../01-introduction/editions.md).
 
+The field accepts **fx**: bind it to a measure that returns the key, kept once in a shared dataset. Renewing the key then means changing that single value — every table built on the dataset follows at its next refresh. The key is still validated locally, inside the visual.
+
 ---
 
 ## 15. Sample Across Items
