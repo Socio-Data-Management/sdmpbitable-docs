@@ -59,6 +59,7 @@ Instead of coloring table cell backgrounds/borders and printing letters, each ac
 |---|---|---|
 | **Font color** | Colors the numeric label next to the bar. | *(no label to color — no effect)* |
 | **Background color** | Colors the bar's fill — solid, or a gradient if a *Gradient end* color is set for that sign (see [Significance colors](#significance-colors--gradients) below). | *(no fill to color — no effect)* |
+| **Label background color** | Colors a rounded **pill behind the numeric label** next to the bar, leaving the bar itself untouched — see [Label background color](#label-background-color) below. | *(no label — no effect)* |
 | **Marker** | A colored shape (circle / square / diamond / triangle — see [Legend](../../04-crosstable-legacy/04-reference/significance.md#significance-legend)) at the bar's tip. | A colored shape at the data point. |
 | **Icon** | The default green/red triangle, or your custom base64 icon, at the bar's tip. | The default/custom icon at the data point. |
 | **Border color** | *(not used — border is reserved for CrossTable's plain cell rendering)* | *(not used)* |
@@ -74,10 +75,30 @@ This table describes an ordinary Data Bar/Data Line cell. [Gap Mode](./gap-mode.
 
 ### When several tests are significant on the same cell
 
-- **Font color** and **Background color** are single values — if more than one active test requests them on the same cell, the **first** matching test (1, then 2, then 3) wins.
+- **Font color**, **Background color** and **Label background color** are single values — if more than one active test requests the same one on a cell, the **first** matching test (1, then 2, then 3) wins. They are independent from each other: test 1 can color the bar (*Background color*) while test 2 puts a pill behind the label (*Label background color*).
 - **Marker** and **Icon** **stack** — you can see, for example, test 1's icon *and* test 2's marker on the same bar tip at once.
 
 📸 **Screenshot — rendered result** `sigcharts-stacking-example.png` — a bar tip showing two decorations at once: one test's icon and another test's marker, stacked.
+
+---
+
+## Label background color
+
+The **Label background color** view is the choice to make when you want the verdict to stand out **without recoloring the bar** — typically when the bar already carries its own color (series color, sign color) that you want to keep.
+
+**Location**: Format pane → **Significance** card → **Significance view option** of test 1, 2 or 3 → *Label background color*.
+
+| Where | Effect |
+|---|---|
+| **Data Bar** (horizontal and vertical), also grouped bars | The numeric label gets a small rounded background in the verdict color (positive / negative). Only **significant** cells are decorated. |
+| **Gap Mode** cells | Same pill behind the gap figure. |
+| **Data Line** | No effect — a line has no label to decorate. |
+| **Plain table cells** (no chart) | There is no label distinct from the cell, so the view behaves like **Background color** (cell background). |
+
+- The pill uses the **Significance colors** of the card — **Positive / Negative — Background start**, and its **Gradient end** if set (see [below](#significance-colors--gradients)) — or the style theme's defaults when left empty.
+- The text color is kept as is, unless **Auto font color** is on: the text then switches to black or white for contrast with the pill.
+- The legend shows a **“123”** sample on a colored pill for a test set to this view.
+- A pill replaces any other label background (for instance the translucent white behind grouped-bar labels).
 
 ---
 

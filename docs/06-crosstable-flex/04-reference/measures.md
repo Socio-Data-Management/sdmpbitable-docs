@@ -38,7 +38,7 @@ Base64 images and inline SVG text (DAX "SVG" measures) are accepted. External `h
 | **Header label** | All | Empty = measure name |
 | **Alignment** | All | Cell alignment — Automatic / Left / Center / Right |
 | **Header alignment** | All | Automatic = the *Column headers alignment* of the [Layout](./layout.md) card |
-| **Min. width (px)** | All | `0` = automatic |
+| **Min. width (px)** | All | `0` = automatic. Also set by dragging the header grip in Edit view — see [Resizing columns](./interactions.md#resizing-columns) |
 | **Columns** | Charts | *One cell per column* (default), *Once per row* (a single cell per row, first non-blank value) or *Columns as series (one chart)* — one chart per row where each column is a series |
 | **Series colors from** | Charts, *Columns as series* | A measure returning a `#RRGGBB` color per column (usually hidden). *Automatic palette* if none |
 | **Show value** | Charts | Prints the value in the chart cell |

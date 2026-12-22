@@ -22,7 +22,7 @@ The **Layout** card sets the overall arrangement of the grid.
 | **Freeze column headers** | On | Keeps the column headers visible while scrolling vertically. |
 | **Freeze row headers** | On | Keeps the row headers visible while scrolling horizontally. |
 | **Merge repeated row headers** | On | Merges identical consecutive row labels of an outer level into one cell. |
-| **Row header min. width (px)** | 0 | `0` = automatic. |
+| **Row header min. width (px)** | 0 | `0` = automatic. Also set by dragging the row-header grip in Edit view — see [Resizing columns](./interactions.md#resizing-columns). |
 | **Column headers alignment** | Center | Left / Center / Right. Each measure can override it — see [Measures](./measures.md). |
 | **Wrap text** | On | Wraps long text in cells instead of truncating. |
 

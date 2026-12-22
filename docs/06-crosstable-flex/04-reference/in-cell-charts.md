@@ -50,7 +50,7 @@ The zero axis is always included in the range, so positive and negative values s
 | **Show zero axis** | On | Draws the zero axis |
 | **Axis color** | #9E9E9E | |
 | **Axis style** | Solid | Solid / Dashed / Dotted |
-| **Show value axis (columns as series)** | On | Graduated axis under the charts that show their columns as series |
+| **Show value axis (columns as series)** | On | Graduated axis under the charts that show their columns as series. Tick labels are kept inside the cell, so the last value never widens the table or triggers a horizontal scrollbar |
 
 ## Columns as series
 

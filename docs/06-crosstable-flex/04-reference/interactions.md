@@ -14,7 +14,16 @@ With **Cross-filter on click** enabled in [Style](./formatting.md), a click on a
 
 ## Tooltip
 
-Hovering a cell shows a native Power BI tooltip with the **row path**, the **column path** and the **measure value**. For a *Columns as series* chart, it lists one line per series with its color. This is simpler than the [Cell Tooltip](../../04-crosstable-legacy/04-reference/tooltip.md) of the survey visuals: there are no bases, indices or significance data here.
+Hovering a cell shows a native Power BI tooltip with the **row path**, the **column path** and the **measure value**. For a *Columns as series* chart, it lists one line per series with its color.
+
+:::note[Images are left out]
+The native tooltip can only display text. A measure displayed as an **image**, and a header that only has a logo (no text label), are therefore **omitted** from the tooltip rather than shown as a placeholder glyph. Headers and measures that have a text label are always listed. This is simpler than the [Cell Tooltip](../../04-crosstable-legacy/04-reference/tooltip.md) of the survey visuals: there are no bases, indices or significance data here.
+
+## Resizing columns
+
+In the report **Edit** view, a **grip** appears on the right edge of each measure header and of the row-header column. Drag it to set the width: a dashed guide and the width in px follow the mouse, and the value is saved on release. **Double-click** the grip to return to automatic width.
+
+The saved value is the same as the **Min. width (px)** of the measure in [Measures](./measures.md#fields-per-measure), or the **Row header min. width (px)** of the [Layout](./layout.md) card — you can also type it there.
 
 ## Context menu (right-click)
 

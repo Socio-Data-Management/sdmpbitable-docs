@@ -14,7 +14,11 @@ History of SDM CrossTable Flex. The visual is new (first builds in **December 20
 
 ## Version 1.0.0.x *(December 2026)*
 
-First release line.
+First release line (builds up to 1.0.0.11 at the time of writing).
+
+- **Column resizing.** Drag the grip of a header in Edit view to set a measure's or the row headers' width; double-click resets it. See [Interactions](../04-reference/interactions.md#resizing-columns).
+- **Tooltip without placeholder glyphs.** Image measures and logo-only headers are left out of the native tooltip. See [Interactions](../04-reference/interactions.md#tooltip).
+- **Value axis no longer overflows.** The last tick label of the *Columns as series* axis stays inside the cell, which removes the unwanted horizontal scrollbar. See [In-cell Charts](../04-reference/in-cell-charts.md#axes).
 
 - **Multi-measure cross table.** Rows, Columns and Values wells; several hierarchy levels on both axes. See [Overview](./overview.md).
 - **Per-measure display type.** *Automatic*, *Number*, *Text*, *Image*, *Bar*, *Column* or *Line*, with a header label, alignment and minimum width per measure. See [Measures & Display Types](../04-reference/measures.md).
